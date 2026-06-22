@@ -1,0 +1,4 @@
+cat > .gitignore << 'EOF'
+node_modules/
+output/
+EOF
